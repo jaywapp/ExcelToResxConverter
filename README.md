@@ -1,4 +1,8 @@
 # ExcelToResxConverter
+
+> [!NOTE]
+> 이 저장소는 더 이상 관리하지 않습니다. 내용은 그대로 볼 수 있지만, 수정이나 새 버전은 나오지 않습니다. (2026-12-28)
+
 Converting Utility from excel file to resx file.
 
 ## 빌드 및 검증
